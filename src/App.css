@@ -1,0 +1,272 @@
+@charset "utf-8";
+
+* {
+  /* 승현의 선물 🎁 */
+  /* 박스 사이즈를 padding, margin 포함해서 계산 + 폰트 pretendard설정 */
+  box-sizing: border-box;
+  font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, 'Helvetica Neue',
+    'Segoe UI', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', 'Apple Color Emoji', 'Segoe UI Emoji',
+    'Segoe UI Symbol', sans-serif;
+  color: #272727;
+}
+
+.scroll-to-top-btn {
+  position: fixed;
+  width: 4%;
+  bottom: 30px;
+  right: 30px;
+  background: green;
+  color: white;
+  padding: 10px 20px;
+  /* border-radius: 30px; */
+  border: none;
+  zindex: 999;
+}
+
+.App {
+  text-align: center;
+}
+
+.logo-box {
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+section {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.logo-box img {
+  width: 20%;
+  padding-top: 60px;
+}
+
+.header-section {
+  background-color: red;
+  height: 50px;
+}
+
+.gradient-line-center {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(to right, transparent, rgb(105, 179, 99), transparent);
+  margin: 50px;
+}
+
+.intro-text {
+  text-align: center;
+  line-height: 24px;
+  padding: 120px;
+  font-size: 16px;
+}
+
+.deviceImg-box img {
+  height: 500px;
+}
+
+.text-group-right {
+  display: flex;
+  flex-direction: column;
+  text-align: end;
+  padding: 100px;
+}
+
+.writing-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  padding: 100px 0;
+}
+
+.main-text {
+  padding-bottom: 40px;
+  font-size: 55px;
+  font-weight: 700;
+}
+
+.sub-text {
+  line-height: 25px;
+}
+
+.centered {
+  text-align: center;
+}
+
+.member-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  padding: 100px 0;
+  background: #f8fbf8;
+}
+
+.slider {
+  /* background-color: red; */
+  width: 60%;
+  height: 100%;
+  padding: 30px;
+  /* margin: px; */
+}
+
+.history-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* margin: 200px; */
+  /* 왜 가운데로 안 갈까? */
+  padding: 200px 0 200px;
+  /* padding-left: 15%; */
+}
+
+.reply-section {
+  display: flex;
+  flex-direction: row;
+  padding: 100px 0 100px 300px;
+  /* justify-content: center;
+  align-items: center; */
+  /* margin-left: 200px; */
+  /* background: #f8fbf8; */
+}
+
+.reply-section img {
+  width: 50%;
+  padding-right: 40px;
+}
+
+.text-group-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.button-section {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  padding: 0;
+  background: #f8fbf8;
+}
+
+.main-btn {
+  text-align: start;
+  letter-spacing: 1px;
+  /* width: 180px; */
+  height: 81px;
+  font-size: 80px;
+  font-weight: 500;
+  /* margin: 0px;*/
+  padding: 0px;
+  background: #f8fbf8;
+  border: none;
+  /* border-bottom: 2px solid #3d7e38; */
+  color: rgb(205, 207, 205);
+  /* border-radius: 3px; */
+  transition: all 0.4s;
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.4s;
+}
+
+.main-btn:after {
+  font-size: 18px;
+  /* content: '»'; */
+  position: absolute;
+  opacity: 0;
+  /* top: 8px; */
+  right: -2px;
+  transition: 0.5s;
+}
+
+.main-btn:hover {
+  /* background: rgb(213, 226, 212); */
+  margin-left: 10px;
+  color: #3d7e38;
+  font-weight: 700;
+}
+
+.main-btn:hover:after {
+  opacity: 1;
+  right: 20px;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.footer {
+  /* background: #f1f6f0; */
+  color: #f1f6f0;
+  font-weight: 300;
+  padding: 30px 0 20px 40px;
+  display: flex;
+  flex-direction: row;
+  text-align: end;
+  font-size: 13px;
+  /* align-items: end; */
+  /* flex-grow: 1; */
+}
+
+.textlogo-section {
+  width: 180px;
+  height: auto;
+  /* flex-grow: 1; */
+}
+
+.footer-text-section {
+  /* padding-left: 200px; */
+  color: rgb(180, 180, 180);
+  text-align: end;
+  flex-grow: 1;
+  padding: 0 100px;
+  letter-spacing: 1px;
+}
+
+/* 
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+} */
